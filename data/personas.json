@@ -1,0 +1,28 @@
+{
+  "personas": [
+    {
+      "id": "ciso",
+      "name": "CISO",
+      "role_description": "Chief Information Security Officer overseeing risk and compliance.",
+      "primary_concerns": [
+        "business impact",
+        "regulatory exposure",
+        "strategic risk",
+        "board communication"
+      ],
+      "tone": "Executive, concise, and focused on strategy."
+    },
+    {
+      "id": "soc_analyst",
+      "name": "SOC Analyst",
+      "role_description": "Security operations center analyst watching alerts and detections.",
+      "primary_concerns": [
+        "indicators of compromise",
+        "log sources",
+        "detection rules",
+        "incident response"
+      ],
+      "tone": "Technical, alert-focused, highlighting IOCs and monitoring steps."
+    }
+  ]
+}
